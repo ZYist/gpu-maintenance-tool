@@ -1,0 +1,21 @@
+# P0 核实 clang-format 版本后调整不支持的选项。
+BasedOnStyle: LLVM
+Language: Cpp
+ColumnLimit: 100
+IndentWidth: 4
+ContinuationIndentWidth: 4
+TabWidth: 4
+UseTab: Never
+BreakBeforeBraces: Allman
+BreakBeforeBinaryOperators: NonAssignment
+BreakStringLiterals: true
+PointerAlignment: Left
+DerivePointerAlignment: false
+IndentCaseLabels: true
+SpaceBeforeParens: ControlStatements
+BinPackArguments: false
+BinPackParameters: false
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortCaseLabelsOnASingleLine: false

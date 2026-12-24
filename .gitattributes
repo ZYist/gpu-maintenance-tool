@@ -1,0 +1,2 @@
+# Linux 构建脚本与文本源码保持 LF，避免跨平台检出改变脚本摘要。
+* text=auto eol=lf

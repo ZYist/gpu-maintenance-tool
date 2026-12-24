@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/driver">
+    <file>preflight.py</file>
+    <file alias="install.sh">../../../install.sh</file>
+  </qresource>
+</RCC>
