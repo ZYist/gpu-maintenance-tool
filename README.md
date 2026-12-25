@@ -63,6 +63,8 @@ cmake --build build -j2 --target gpu-maintenance-tool
 
 ## 文档
 
+**[文档中心](docs/README.md)** 按使用、开发、测试和发布任务导航。了解现有功能请先读[软件需求](docs/REQUIREMENTS.md)，评审改动可对照[总体设计](docs/ARCHITECTURE.md)和[验收标准](docs/ACCEPTANCE.md)。
+
 - [安装、构建及运行](docs/INSTALL.md)
 - [用户指南](docs/USER-GUIDE.md)
 - [开发指南](docs/DEVELOPMENT.md)

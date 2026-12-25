@@ -2,6 +2,8 @@
 
 当前为 Qt 5 Widgets / C++17 的 Linux 原生 CMake 工程。MVP 冻结在本地驱动软件包检测、预检与受控安装升级；本次归档不扩展功能。新功能顺序以 [ROADMAP.md](../ROADMAP.md) 为准。
 
+按任务查阅[文档中心](README.md)。修改预检或安装流程前，对照[详细设计](DETAILED-DESIGN.md)、[协议定义](BACKEND-PROTOCOL.md)和[安全设计](SECURITY-DESIGN.md)。选择回归范围时参照[测试计划](TEST-PLAN.md)和[验收标准](ACCEPTANCE.md)。
+
 ## 1. 主要模块
 
 | 文件 | 职责 |
